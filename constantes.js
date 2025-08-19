@@ -1,2 +1,2 @@
-var BaseUrlEleitor = 'https://eleitorbarao.squareweb.app';
-var BaseUrlMesario = 'https://mesariobarao.squareweb.app';
+var BaseUrlEleitor = 'https://eleitor.squareweb.app';
+var BaseUrlMesario = 'https://mesario.squareweb.app';
